@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/api/db/(.*)", "destination": "/api/db/[...slug]" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}
